@@ -35,12 +35,3 @@ Backend/Database: Firebase (Authentication + Realtime Database)
 <img width="1902" height="905" alt="Image" src="https://github.com/user-attachments/assets/d15e7e73-7277-4892-b5f4-9bf64b62e78e" />
 
 <img width="1919" height="909" alt="Image" src="https://github.com/user-attachments/assets/9b6ea339-1c2f-427f-97af-8f6b42fbd23b" />
-const firebaseConfig = {
-  apiKey: "AIzaSyAbNZwOVuz7A_U7ltMdWP8nM-F4CfKdagU",
-  authDomain: "gym-management-system-1cee4.firebaseapp.com",
-  projectId: "gym-management-system-1cee4",
-  storageBucket: "gym-management-system-1cee4.firebasestorage.app",
-  messagingSenderId: "629912166662",
-  appId: "1:629912166662:web:b531123853e0eb34bdfe87",
-  measurementId: "G-YE0RJ7V7YX"
-};
